@@ -31,6 +31,8 @@ def repeat_grid(geometry: Geometry, width: int = 3, height: int = 3):
 </tbody>
 </table>
 
+You can also [try the Geometry Script skill online](https://socialistic.ai/en/skill/geometry-script-ebc915?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=hyperlink) to write and test node-tree scripts before installing the Blender 5.2+ extension locally.
+
 ## Installation
 Geometry Script is a Blender extension and requires Blender 5.2 or newer.
 
